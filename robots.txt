@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hematita-estetica-e-saude.vercel.app/sitemap.xml
